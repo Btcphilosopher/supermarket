@@ -1,0 +1,8 @@
+{
+  "name": "Supermarket Ecosystem",
+  "description": "Unified grocery commerce, logistics tracking, pricing intelligence, loyalty system and AI shopping helper.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
